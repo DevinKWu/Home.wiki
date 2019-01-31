@@ -1,2 +1,2 @@
-Windows hosts
+# Windows hosts
 C:\Windows\System32\drivers\etc\hosts
